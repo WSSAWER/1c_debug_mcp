@@ -1,0 +1,22 @@
+{
+  "Id": "onec-debug",
+  "Name": "1C Debug MCP",
+  "Enabled": false,
+  "StartOnLaunch": false,
+  "Entry": "server.cjs",
+  "RawCommandArguments": [],
+  "WorkerExecutable": "node.exe",
+  "WorkingDirectory": "{APP_DIR}\\mcps\\onec-debug\\server",
+  "InternalPort": 11612,
+  "ExternalPort": 11512,
+  "McpPath": "/mcp",
+  "HealthPath": "/healthz",
+  "InstallMethod": "git",
+  "GitRepository": "https://github.com/WSSAWER/1c_debug_mcp.git",
+  "Install": {
+    "PostInstallCommand": ""
+  },
+  "InstallVariables": [],
+  "Commands": [],
+  "ConfigFiles": []
+}
