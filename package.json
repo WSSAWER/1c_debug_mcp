@@ -1,29 +1,13 @@
 {
-  "name": "1c-debug-mcp",
+  "name": "1c-debug-mcp-runtime",
   "version": "0.1.0",
   "private": true,
-  "description": "Standalone MCP server for remote 1C:Enterprise HTTP RDBG sessions",
+  "description": "Portable runtime payload for 1C Debug MCP",
   "license": "MIT",
-  "type": "module",
   "engines": {
     "node": ">=20"
   },
   "scripts": {
-    "build": "node esbuild.mjs",
-    "check": "tsc --noEmit",
-    "test": "npm run check && npm run build && node .test/smoke.mjs",
-    "release:build": "npm test && node scripts/build-release.mjs",
-    "start": "node dist/server.cjs"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
-    "fast-xml-parser": "^5.11.0",
-    "iconv-lite": "^0.7.2",
-    "zod": "^4.4.3"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0",
-    "esbuild": "^0.25.0",
-    "typescript": "^5.9.3"
+    "start": "node server.cjs"
   }
 }
