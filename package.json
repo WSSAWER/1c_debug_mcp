@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Portable runtime payload for 1C Debug MCP",
-  "license": "MIT",
+  "license": "SEE LICENSE IN PRODUCT-LICENSE.txt",
   "engines": {
     "node": ">=20"
   },
